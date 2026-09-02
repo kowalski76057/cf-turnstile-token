@@ -1,4 +1,4 @@
-"""turnstile-token-cli: obtain Cloudflare Turnstile tokens from the command line.
+"""cf-turnstile-token: obtain Cloudflare Turnstile tokens from the command line.
 
 Reads a Turnstile sitekey from a page (or takes it directly), submits a solve
 task to the Peak API, and returns a valid ``cf-turnstile-response`` token ready
@@ -10,9 +10,9 @@ a full browser.
 
 Typical use::
 
-    turnstile-token --sitekey 0x4AAAAAAAxxxx --url https://example.com/
+    cf-turnstile-token --sitekey 0x4AAAAAAAxxxx --url https://example.com/
 
-    turnstile-token --page https://example.com/protected
+    cf-turnstile-token --page https://example.com/protected
 """
 from __future__ import annotations
 
@@ -50,7 +50,7 @@ class SolveResult:
 
 def read_page(url: str, timeout: float = 30.0) -> str:
     """Fetch a page and return its text body."""
-    req = Request(url, headers={"User-Agent": "turnstile-token-cli/1.0"})
+    req = Request(url, headers={"User-Agent": "cf-turnstile-token/1.0"})
     with urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="replace")
 
@@ -131,7 +131,7 @@ def solve(
 
 def main(argv: Optional[list[str]] = None) -> int:
     parser = argparse.ArgumentParser(
-        prog="turnstile-token",
+        prog="cf-turnstile-token",
         description="Obtain a Cloudflare Turnstile token via the Peak API.",
     )
     parser.add_argument("--sitekey", help="Turnstile sitekey (0x...)")

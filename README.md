@@ -1,8 +1,8 @@
-<a href="https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli">
+<a href="https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token">
   <img src="./assets/peak-banner.png" alt="Peak - solve Cloudflare Turnstile & the 5s challenge in ~1s" width="100%">
 </a>
 
-# Turnstile Token CLI
+# Cloudflare Turnstile Token
 
 > A scriptable command-line client for obtaining Cloudflare Turnstile tokens via
 > the Peak API — built for CI pipelines, QA automation, and integration
@@ -39,7 +39,7 @@ interface with automatic sitekey extraction, retries, and structured output.
 
 ```console
 $ export PEAK_API_KEY=pk_your_api_key
-$ python turnstile_token_cli.py \
+$ python cf_turnstile_token.py \
     --page https://example.com/protected \
     --url https://example.com/
 sitekey: 0x4AAAAAAAxxxx
@@ -49,7 +49,7 @@ sitekey: 0x4AAAAAAAxxxx
 Or with an explicit sitekey and a proxy:
 
 ```console
-$ python turnstile_token_cli.py \
+$ python cf_turnstile_token.py \
     --sitekey 0x4AAAAAAAxxxx \
     --url https://example.com/ \
     --proxy http://user:pass@1.2.3.4:8080
@@ -59,7 +59,7 @@ $ python turnstile_token_cli.py \
 JSON output for pipelines:
 
 ```console
-$ python turnstile_token_cli.py \
+$ python cf_turnstile_token.py \
     --page https://example.com/ \
     --url https://example.com/ \
     --output json
@@ -71,7 +71,7 @@ $ python turnstile_token_cli.py \
 
 ## Installation
 
-No dependencies beyond the Python standard library. Copy `turnstile_token_cli.py`
+No dependencies beyond the Python standard library. Copy `cf_turnstile_token.py`
 anywhere, or install as a module:
 
 ```console
@@ -136,7 +136,7 @@ except PeakError as exc:
 ### CI / shell
 
 ```bash
-TOKEN=$(python turnstile_token_cli.py --page https://example.com/ --url https://example.com/)
+TOKEN=$(python cf_turnstile_token.py --page https://example.com/ --url https://example.com/)
 curl -X POST https://example.com/submit \
   -H "cf-turnstile-response: $TOKEN" \
   -d "payload=..."
@@ -152,12 +152,12 @@ curl -X POST https://example.com/submit \
 
 ## Powered by Peak
 
-This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli) to solve Turnstile.
+This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token) to solve Turnstile.
 - Solve Cloudflare Turnstile & the 5s challenge in about a second
 - Pay only for successful solves - from $1 / 1,000
 - Free API key, no card. Use code **`PEAKGH`** for bonus trial credit.
 
-[Get your free API key](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli) • [Docs](https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli) • [Pricing](https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli)
+[Get your free API key](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token) • [Docs](https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token) • [Pricing](https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token)
 
 ## License
 

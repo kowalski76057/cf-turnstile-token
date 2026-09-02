@@ -7,7 +7,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from turnstile_token_cli import solve  # noqa: E402
+from cf_turnstile_token import solve  # noqa: E402
 
 API_KEY = os.environ.get("PEAK_API_KEY", "pk_your_api_key")
 SITEKEY = "0x4AAAAAAAxxxx"

@@ -6,7 +6,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from turnstile_token_cli import extract_sitekey, read_page, solve  # noqa: E402
+from cf_turnstile_token import extract_sitekey, read_page, solve  # noqa: E402
 
 API_KEY = os.environ.get("PEAK_API_KEY", "pk_your_api_key")
 SITES = [

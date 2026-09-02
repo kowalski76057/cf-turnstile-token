@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "turnstile-token-cli"
+name = "cf-turnstile-token"
 version = "1.0.0"
 description = "Scriptable Cloudflare Turnstile token CLI via the Peak API - sitekey discovery, solve, and token output for CI and automation."
 readme = "README.md"
@@ -32,20 +32,20 @@ classifiers = [
 dependencies = []
 
 [project.scripts]
-turnstile-token = "turnstile_token_cli:main"
+cf-turnstile-token = "cf_turnstile_token:main"
 
 [project.urls]
-Homepage = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli"
-Documentation = "https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli"
-Pricing = "https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli"
-Source = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=turnstile-token-cli"
+Homepage = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token"
+Documentation = "https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token"
+Pricing = "https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token"
+Source = "https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token"
 
 [tool.hatch.build.targets.wheel]
 packages = ["."]
 
 [tool.hatch.build.targets.sdist]
 include = [
-  "turnstile_token_cli.py",
+  "cf_turnstile_token.py",
   "README.md",
   "LICENSE",
   "examples",
