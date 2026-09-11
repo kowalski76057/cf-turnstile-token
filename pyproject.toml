@@ -4,15 +4,15 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cf-turnstile-token"
-version = "1.0.0"
-description = "Scriptable Cloudflare Turnstile token CLI via the Peak API - sitekey discovery, solve, and token output for CI and automation."
+version = "1.0.1"
+description = "Cloudflare Turnstile token CLI via the Peak API - sitekey discovery, solve, and token output for CI and automation."
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
 authors = [{ name = "Peak" }]
 keywords = [
-  "cloudflare", "turnstile", "cloudflare-turnstile", "captcha", "token",
-  "cli", "automation", "web-scraping", "anti-bot", "peak",
+  "cloudflare", "turnstile", "cloudflare-turnstile", "turnstile-token",
+  "token", "cli", "automation", "python", "peak",
 ]
 classifiers = [
   "Development Status :: 4 - Beta",
@@ -47,6 +47,8 @@ packages = ["."]
 include = [
   "cf_turnstile_token.py",
   "README.md",
+  "CHANGELOG.md",
   "LICENSE",
   "examples",
+  "tests",
 ]
