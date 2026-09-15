@@ -2,6 +2,12 @@
   <img src="./assets/peak-banner.png" alt="Peak - solve Cloudflare Turnstile & the 5s challenge in ~1s" width="100%">
 </a>
 
+<p align="center">
+  <a href="https://t.me/AlpinTamhas928"><img src="./assets/telegram-blue.svg" width="200" alt="Telegram - @AlpinTamhas928"></a>
+</p>
+
+<p align="center"><b>Sponsorship &amp; contact:</b> ranking projects in the <b>top 1–5 GitHub search results</b> — <a href="https://t.me/AlpinTamhas928">message me on Telegram</a> to get yours there.</p>
+
 # Cloudflare Turnstile Token
 
 > A scriptable command-line client for obtaining Cloudflare Turnstile tokens via
@@ -81,7 +87,7 @@ $ pip install .
 Then use the entry point:
 
 ```console
-$ turnstile-token --page https://example.com/ --url https://example.com/
+$ cf-turnstile-token --page https://example.com/ --url https://example.com/
 ```
 
 ## How it works
@@ -121,7 +127,7 @@ Scans a page body for the first Turnstile sitekey and returns it (or `None`).
 ### Inside a Python script
 
 ```python
-from turnstile_token_cli import solve, PeakError, extract_sitekey, read_page
+from cf_turnstile_token import solve, PeakError, extract_sitekey, read_page
 
 html = read_page("https://example.com/protected")
 sitekey = extract_sitekey(html)
@@ -153,11 +159,27 @@ curl -X POST https://example.com/submit \
 ## Powered by Peak
 
 This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token) to solve Turnstile.
-- Solve Cloudflare Turnstile & the 5s challenge in about a second
-- Pay only for successful solves - from $1 / 1,000
-- Free API key, no card. Use code **`PEAKGH`** for bonus trial credit.
+- ✅ **1,000 free solves to start - no card.** [Grab 1,000 free solves](https://peak.fo?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token) and pay only for successful solves.
+- From **$0.8 / 1,000** successful solves.
+- Solve Cloudflare Turnstile & the 5s challenge in about a second.
 
 [Get your free API key](https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token) • [Docs](https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token) • [Pricing](https://peak.fo/pricing?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token)
+
+---
+
+<p align="center">
+  <b>Your project deserves to be found.</b><br>
+  <i>Top 1–5 GitHub search placement for your keywords — the same treatment this repository got.</i>
+</p>
+
+<p align="center">
+  🎯 <b>Exact keywords</b> &nbsp;·&nbsp; 📈 <b>Visible growth</b> &nbsp;·&nbsp; 💸 <b>Budget-friendly</b>
+</p>
+
+<p align="center">
+  <a href="https://t.me/AlpinTamhas928"><img src="./assets/telegram-dark.svg" width="220" alt="Telegram - @AlpinTamhas928"></a><br>
+  <i>Contact me on Telegram for the package — small budgets, real results</i>
+</p>
 
 ## License
 
