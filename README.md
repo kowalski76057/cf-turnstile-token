@@ -2,12 +2,6 @@
   <img src="./assets/peak-banner.png" alt="Peak - solve Cloudflare Turnstile & the 5s challenge in ~1s" width="100%">
 </a>
 
-<p align="center">
-  <a href="https://t.me/AlpinTamhas928"><img src="./assets/telegram-blue.svg" width="200" alt="Telegram - @AlpinTamhas928"></a>
-</p>
-
-<p align="center"><b>Sponsorship &amp; contact:</b> ranking projects in the <b>top 1–5 GitHub search results</b> — <a href="https://t.me/AlpinTamhas928">message me on Telegram</a> to get yours there.</p>
-
 # Cloudflare Turnstile Token
 
 > A scriptable command-line client for obtaining Cloudflare Turnstile tokens via
@@ -19,6 +13,13 @@ one explicitly), submits a solve task to the Peak API, and returns a valid
 `cf-turnstile-response` token you can inject into a request or form. It has no
 browser dependency, no interactive steps, and is designed to run anywhere a
 plain Python 3.8+ runtime exists.
+
+<a href="https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token"><img src="./assets/btn-free-key.png" alt="Get Free 1000 Solves" height="46"></a>
+&nbsp;
+<a href="https://peak.fo/?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token#pricing"><img src="./assets/btn-pricing.png" alt="Pricing" height="46"></a>
+&nbsp;
+<a href="https://peak.fo/docs/turnstile?utm_source=github&utm_medium=readme&utm_campaign=packages&utm_content=cf-turnstile-token"><img src="./assets/btn-docs.png" alt="Read the docs" height="46"></a>
+
 
 ## Why
 
