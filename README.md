@@ -185,3 +185,7 @@ This package uses [Peak](https://peak.fo/?utm_source=github&utm_medium=readme&ut
 ## License
 
 MIT
+
+## Sticky proxy: one exit for solve and redeem
+
+`examples/sticky_proxy.py` solves through a proxy and keeps the same proxy on the session that redeems the token.
